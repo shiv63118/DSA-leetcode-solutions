@@ -1,3 +1,4 @@
+#self crossing
 class Solution:
     def isSelfCrossing(self, distance):
         for i in range(3, len(distance)):
