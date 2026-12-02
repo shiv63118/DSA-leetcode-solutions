@@ -1,3 +1,4 @@
+#perfect recangle 
 class Solution:
     def isRectangleCover(self, rectangles):
         area = 0
