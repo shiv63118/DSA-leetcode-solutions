@@ -1,3 +1,5 @@
+# minimum index sum of two lists
+
 def findRestaurant(list1, list2):
     ans = []
     ind = 20001
