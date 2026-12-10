@@ -1,4 +1,5 @@
 # integer breack
+
 class Solution:
     def integerBreak(self, n: int) -> int:
         dp = [0] * (n + 1)
