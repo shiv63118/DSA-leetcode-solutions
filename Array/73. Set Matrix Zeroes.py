@@ -1,3 +1,5 @@
+# set matrics zeros
+
 class Solution:
     def setZeroes(self, matrix):
         m = len(matrix)
